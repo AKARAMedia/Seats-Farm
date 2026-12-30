@@ -147,8 +147,15 @@ p { margin: 0 0 1em; }
 
 .main-nav ul {
   display: flex;
-  gap: 30px;
+  gap: 28px;
   flex-wrap: wrap;
+}
+html[lang="ja"] .main-nav ul {
+  gap: 16px;
+}
+html[lang="ja"] .main-nav a {
+  font-size: 0.9rem;
+  white-space: nowrap;
 }
 .main-nav a {
   font-weight: 600;
